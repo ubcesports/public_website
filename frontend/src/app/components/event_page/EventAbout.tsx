@@ -9,7 +9,7 @@ const EventAbout = ({ event }: EventAboutProps) => {
   const { heading, location, date, body, button } = event.about;
 
   return (
-    <section id="about" className="w-full scroll-mt-0 px-5 py-12 sm:py-16">
+    <section id="about" className="w-full px-5 py-12 sm:py-16">
       <div className="mx-auto flex w-full max-w-4xl flex-col items-center gap-8 text-center">
         <div className="flex flex-col items-center gap-1">
           <h2

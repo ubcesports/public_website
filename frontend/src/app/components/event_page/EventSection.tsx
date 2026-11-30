@@ -19,7 +19,7 @@ const EventSection = ({
   children,
 }: EventSectionProps) => {
   return (
-    <section id={id} className="w-full scroll-mt-24 px-5 py-8 sm:py-10">
+    <section id={id} className="w-full px-5 py-8 sm:py-10">
       <div
         className={`mx-auto flex w-full flex-col gap-6 ${wide ? "max-w-6xl" : "max-w-4xl"} ${centered ? "items-center text-center" : ""}`}
       >

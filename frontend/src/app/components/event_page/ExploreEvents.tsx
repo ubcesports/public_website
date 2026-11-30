@@ -9,7 +9,7 @@ type ExploreEventsProps = {
 
 const ExploreEvents = ({ currentSlug }: ExploreEventsProps) => {
   return (
-    <section id="explore-events" className="w-full scroll-mt-24">
+    <section id="explore-events" className="w-full">
       {/* Title band with layered hollow/solid heading */}
       <div className="w-full overflow-hidden bg-linear-to-r from-teal to-darker-light-blue px-5 py-10 sm:px-14 sm:py-16">
         <div className="grid text-3xl uppercase sm:text-4xl lg:text-5xl">

@@ -10,7 +10,7 @@ export default function Events({ imageSrc, location, events }: EventsProps) {
   return (
     <section
       id="events"
-      className="relative isolate flex min-h-svh w-full overflow-hidden bg-bg-dark-blue text-white"
+      className="relative isolate flex min-h-[calc(100svh-var(--header-height))] w-full overflow-hidden bg-bg-dark-blue text-white"
     >
       <Image
         src={imageSrc}

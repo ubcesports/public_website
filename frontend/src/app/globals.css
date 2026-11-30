@@ -58,8 +58,21 @@
   }
 }
 
+:root {
+  /* Fixed header height: py-4 + logo (size-11 on mobile, size-15 on lg) */
+  --header-height: 76px;
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --header-height: 92px;
+  }
+}
+
 html {
   scroll-behavior: smooth;
+  /* The header is fixed, so anchor links stop below it instead of under it. */
+  scroll-padding-top: var(--header-height);
 }
 
 @media (prefers-reduced-motion: reduce) {

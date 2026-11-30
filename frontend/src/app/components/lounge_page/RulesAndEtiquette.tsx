@@ -1,6 +1,6 @@
 const RulesAndEtiquette = () => {
   return (
-    <section id="rules" className="w-full scroll-mt-24 px-5 py-10">
+    <section id="rules" className="w-full px-5 py-10">
       <div className="mx-auto w-full max-w-4xl">
         <h2
           className="

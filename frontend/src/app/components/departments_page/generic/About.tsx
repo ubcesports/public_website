@@ -10,7 +10,7 @@ export default function About({ imageSrc, description }: AboutProps) {
   return (
     <section
       id="about"
-      className="relative isolate flex min-h-svh w-full overflow-hidden bg-bg-dark-blue"
+      className="relative isolate flex min-h-[calc(100svh-var(--header-height))] w-full overflow-hidden bg-bg-dark-blue"
     >
       <Image
         src={imageSrc}

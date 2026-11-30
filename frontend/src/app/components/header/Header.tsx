@@ -97,7 +97,7 @@ export default function Header() {
           <nav
             className="
               absolute left-0 top-full
-              flex min-h-[calc(100dvh-76px)] w-full
+              flex min-h-[calc(100dvh-var(--header-height))] w-full
               flex-col items-center
               bg-bg-dark-blue
               lg:hidden
