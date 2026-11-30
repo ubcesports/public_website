@@ -24,53 +24,35 @@ const navLinkClasses =
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState<boolean>(false);
-  const [headerOpacity, setHeaderOpacity] = useState(1);
+  const [isScrolled, setIsScrolled] = useState<boolean>(false);
 
   useEffect(() => {
-    let animationFrame: number | null = null;
+    const updateScrolled = () => setIsScrolled(window.scrollY > 24);
 
-    const updateOpacity = () => {
-      const hero = document.querySelector<HTMLElement>("main > section:first-child");
-      const fadeDistance = (hero?.offsetHeight ?? window.innerHeight) * 0.25;
-      const opacity = Math.max(0, 1 - window.scrollY / fadeDistance);
+    updateScrolled();
+    window.addEventListener("scroll", updateScrolled, { passive: true });
 
-      setHeaderOpacity(opacity);
-      animationFrame = null;
-    };
-
-    const handleScroll = () => {
-      if (animationFrame === null) {
-        animationFrame = window.requestAnimationFrame(updateOpacity);
-      }
-    };
-
-    updateOpacity();
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    window.addEventListener("resize", handleScroll);
-
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-      window.removeEventListener("resize", handleScroll);
-
-      if (animationFrame !== null) {
-        window.cancelAnimationFrame(animationFrame);
-      }
-    };
+    return () => window.removeEventListener("scroll", updateScrolled);
   }, []);
 
+  const isSolid = isMenuOpen || isScrolled;
+
   return (
-    <header
-      style={{
-        opacity: isMenuOpen ? 1 : headerOpacity,
-        pointerEvents: !isMenuOpen && headerOpacity < 0.05 ? "none" : "auto",
-      }}
-      className={cx(
-        "fixed top-0 left-0 z-50 w-full transition-opacity duration-75",
-        isMenuOpen
-          ? "bg-bg-dark-blue"
-          : "bg-[linear-gradient(to_bottom,var(--bg-dark-blue)_0%,var(--bg-dark-blue)_35%,color-mix(in_srgb,var(--bg-dark-blue)_95%,transparent)_50%,color-mix(in_srgb,var(--bg-dark-blue)_85%,transparent)_62%,color-mix(in_srgb,var(--bg-dark-blue)_70%,transparent)_72%,color-mix(in_srgb,var(--bg-dark-blue)_50%,transparent)_82%,color-mix(in_srgb,var(--bg-dark-blue)_30%,transparent)_90%,color-mix(in_srgb,var(--bg-dark-blue)_12%,transparent)_96%,transparent_100%)]",
-      )}
-    >
+    <header className="fixed top-0 left-0 z-50 w-full">
+      {/* Fading gradient shown at the top of the page */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_bottom,var(--bg-dark-blue)_0%,var(--bg-dark-blue)_35%,color-mix(in_srgb,var(--bg-dark-blue)_95%,transparent)_50%,color-mix(in_srgb,var(--bg-dark-blue)_85%,transparent)_62%,color-mix(in_srgb,var(--bg-dark-blue)_70%,transparent)_72%,color-mix(in_srgb,var(--bg-dark-blue)_50%,transparent)_82%,color-mix(in_srgb,var(--bg-dark-blue)_30%,transparent)_90%,color-mix(in_srgb,var(--bg-dark-blue)_12%,transparent)_96%,transparent_100%)]"
+      />
+      {/* Same colour, solid, once the user scrolls (or the mobile menu is open) */}
+      <div
+        aria-hidden
+        className={cx(
+          "pointer-events-none absolute inset-0 bg-bg-dark-blue transition-opacity duration-300",
+          "border-b border-white/10 shadow-[0_6px_20px_rgba(0,0,0,0.55)]",
+          isSolid ? "opacity-100" : "opacity-0",
+        )}
+      />
       <div className="relative z-10 flex w-full items-center px-5 py-4">
         {/* Logo */}
         <HeaderLogo />
