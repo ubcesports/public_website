@@ -100,18 +100,44 @@ const toExecProfile = (exec: RawExec): ExecProfile => ({
     ),
 });
 
-// Reads the latest year's file (e.g. 2026-2027.json) from src/data/execs, keeping JSON order within each group.
-export async function getExecProfiles(): Promise<GroupedExecs> {
+const readLatestExecs = async (): Promise<RawExec[]> => {
   const files = (await readdir(EXECS_DIR)).filter((file) => file.endsWith(".json")).sort();
   const latest = files.at(-1);
-  if (!latest) return {};
+  if (!latest) return [];
+  return JSON.parse(await readFile(path.join(EXECS_DIR, latest), "utf-8"));
+};
 
-  const raw: RawExec[] = JSON.parse(await readFile(path.join(EXECS_DIR, latest), "utf-8"));
-
+// Reads the latest year's file (e.g. 2026-2027.json) from src/data/execs, keeping JSON order within each group.
+export async function getExecProfiles(): Promise<GroupedExecs> {
   const grouped: GroupedExecs = {};
-  for (const exec of raw) {
+  for (const exec of await readLatestExecs()) {
     const group = ROLE_TO_GROUP[exec.role];
     (grouped[group] ??= []).push(toExecProfile(exec));
   }
   return grouped;
+}
+
+// Department page slug -> department name used in the execs JSON
+const DEPARTMENT_NAMES: Record<string, string> = {
+  cs2: "CS2",
+  fgc: "FGC",
+  geoguessr: "GeoGuessr",
+  lol: "League of Legends",
+  r6: "R6",
+  rg: "Rhythm Games",
+  rivals: "Marvel Rivals",
+  smashultimate: "SSBU",
+  splatoon: "Splatoon",
+  ssbm: "SSBM",
+  tetris: "Tetris",
+  tft: "Teamfight Tactics",
+  val: "Valorant",
+};
+
+export async function getDepartmentDirectors(slug: string): Promise<ExecProfile[]> {
+  const name = DEPARTMENT_NAMES[slug];
+  if (!name) return [];
+  return (await readLatestExecs())
+    .filter((exec) => exec.role === "game_director" && exec.departments.includes(name))
+    .map(toExecProfile);
 }

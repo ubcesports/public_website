@@ -1,3 +1,4 @@
+import { UserRound } from "lucide-react";
 import type { IconType } from "react-icons";
 import { SiInstagram, SiTiktok, SiTwitch, SiX, SiYoutube } from "react-icons/si";
 import { FaGithub, FaLinkedin } from "react-icons/fa6";
@@ -23,14 +24,6 @@ const SOCIAL_LABELS: Record<ExecSocialPlatform, string> = {
   github: "GitHub",
 };
 
-const getInitials = (fullName: string) =>
-  fullName
-    .trim()
-    .split(/\s+/)
-    .slice(0, 2)
-    .map((part) => part[0]?.toUpperCase() ?? "")
-    .join("");
-
 type ExecCardProps = {
   exec: ExecProfile;
 };
@@ -46,13 +39,9 @@ const ExecCard = ({ exec }: ExecCardProps) => {
         ) : (
           <div
             aria-hidden="true"
-            className="
-              flex size-full items-center justify-center
-              bg-linear-to-br from-space-teal to-space-purple
-              font-game text-3xl font-bold text-white sm:text-4xl
-            "
+            className="flex size-full items-center justify-center bg-space-purple/80 text-white/70"
           >
-            {getInitials(exec.fullName)}
+            <UserRound className="size-1/2" strokeWidth={1.5} />
           </div>
         )}
       </div>
