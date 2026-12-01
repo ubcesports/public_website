@@ -3,7 +3,6 @@ import Hero from "../../components/departments_page/generic/Hero";
 import About from "../../components/departments_page/generic/About";
 import Events from "../../components/departments_page/generic/Events";
 import Teams from "../../components/departments_page/generic/Teams";
-import Directors from "../../components/departments_page/generic/Directors";
 // import StickerStrip from '../../components/departments_page/generic/StickerStrip';
 import { gameData } from "../../../constants/gameData";
 
@@ -23,8 +22,8 @@ export default function GamePage() {
         <Events imageSrc={game.eventsImage} location={game.location} events={game.events} />
         {/* Photo gallery: re-enable once we have photos. */}
         {/* <StickerStrip images={game.stickerStripImages} /> */}
-        <Teams playerCardImage={game.playerCardImage} />
-        <Directors directors={game.directors} />
+        <Teams department="splatoon" />
+        {/* Directors opted out of being shown on this page. */}
       </div>
     </main>
   );

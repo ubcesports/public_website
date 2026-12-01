@@ -23,8 +23,8 @@ export default function GamePage() {
         <Events imageSrc={game.eventsImage} location={game.location} events={game.events} />
         {/* Photo gallery: re-enable once we have photos. */}
         {/* <StickerStrip images={game.stickerStripImages} /> */}
-        <Teams playerCardImage={game.playerCardImage} />
-        <Directors directors={game.directors} />
+        <Teams department="rivals" />
+        <Directors department="rivals" />
       </div>
     </main>
   );
