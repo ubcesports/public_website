@@ -4,7 +4,10 @@ import GameDepartmentCard from "./GameDepartmentCard";
 
 const GameDepartments = () => {
   return (
-    <section id="game-departments" className="relative min-h-svh w-full overflow-hidden">
+    <section
+      id="game-departments"
+      className="relative min-h-[calc(100svh-var(--header-height))] w-full overflow-hidden"
+    >
       {/* Background Base */}
       <div
         aria-hidden="true"

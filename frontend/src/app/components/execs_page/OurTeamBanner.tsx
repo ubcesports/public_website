@@ -4,7 +4,7 @@ const OurTeamBanner = () => {
   return (
     <div
       id="our-team"
-      className="w-full scroll-mt-0 bg-linear-to-r from-teal to-darker-light-blue py-8 text-center"
+      className="w-full bg-linear-to-r from-teal to-darker-light-blue py-8 text-center"
     >
       <h2 className="relative inline-block font-header text-3xl uppercase text-bg-dark-blue sm:text-5xl lg:text-6xl">
         {/* Hollow echo peeking out above the solid title */}

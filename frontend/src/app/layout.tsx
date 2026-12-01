@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Cascadia_Mono, Lexend_Exa, Nata_Sans, Russo_One } from "next/font/google";
 import "./globals.css";
 import localFont from "next/font/local";
 import Header from "./components/header/Header";
@@ -33,32 +32,34 @@ const haverbrookeHollow = localFont({
 });
 
 // Game dept headers
-const lexendExa = Lexend_Exa({
+const lexendExa = localFont({
+  src: "./fonts/LexendExa.woff2",
   variable: "--font-lexend-exa",
-  subsets: ["latin"],
-  weight: "variable",
+  weight: "100 900",
+  display: "swap",
 });
 
-const russoOne = Russo_One({
+const russoOne = localFont({
+  src: "./fonts/RussoOne.woff2",
   variable: "--font-russo-one",
-  subsets: ["latin"],
   weight: "400",
+  display: "swap",
 });
 
 // Body
-const nataSans = Nata_Sans({
+const nataSans = localFont({
+  src: "./fonts/NataSans.woff2",
   variable: "--font-nata-sans",
-  subsets: ["latin"],
-  weight: "variable",
-  adjustFontFallback: false,
+  weight: "100 900",
+  display: "swap",
 });
 
 // Monospace
-const cascadiaMono = Cascadia_Mono({
+const cascadiaMono = localFont({
+  src: "./fonts/CascadiaMono.woff2",
   variable: "--font-cascadia-mono",
-  subsets: ["latin"],
   weight: "400",
-  adjustFontFallback: false,
+  display: "swap",
 });
 
 export const metadata: Metadata = {

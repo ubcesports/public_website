@@ -42,7 +42,7 @@ export default function SplashPage() {
         />
 
         <span className="mb-6 max-w-full bg-[#2D344A] rounded-xl p-2 shadow-2xl text-center font-mono md:text-2xl text-lg text-bold">
-          September 25TH, 2026 - AMS Nest Great Hall
+          October 9TH, 2026 - AMS Nest Great Hall
         </span>
 
         <GradientButton href="/events" textSize="md:text-xl text-md">

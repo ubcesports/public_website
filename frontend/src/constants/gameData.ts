@@ -248,7 +248,7 @@ export const gameData: Record<string, GamePageData> = {
       "Our department looks to bring the TFT community together through exciting tournaments, LAN events, and community activities. From competitive online brackets to chill inhouses in the Lenovo Legion Gaming Lounge, we create memorable experiences for players of all skill levels.",
     events: [
       "Static Fire LAN - September 12-13",
-      "Liftoff - October",
+      "Liftoff - October 9",
       "Cascadia - February-March",
       "Expo - TBD",
       "Weekly inhouses in the Lenovo Legion Gaming Lounge on Tuesdays 6-8 PM",

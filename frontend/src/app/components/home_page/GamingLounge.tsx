@@ -5,7 +5,10 @@ import ScrollDownButton from "../ScrollDownButton";
 
 const GamingLounge = () => {
   return (
-    <section id="gaming-lounge" className="relative min-h-svh w-full overflow-hidden">
+    <section
+      id="gaming-lounge"
+      className="relative min-h-[calc(100svh-var(--header-height))] w-full overflow-hidden"
+    >
       {/* Background image */}
       <Image
         src="/images/gaming_lounge.jpg"
@@ -30,7 +33,7 @@ const GamingLounge = () => {
       />
 
       {/* Content */}
-      <div className="relative z-10 flex min-h-svh items-center justify-center px-5 py-16">
+      <div className="relative z-10 flex min-h-[calc(100svh-var(--header-height))] items-center justify-center px-5 py-16">
         <div className="flex w-full max-w-2xl flex-col items-center justify-center lg:mr-auto lg:ml-15">
           <div className="flex flex-col justify-center items-center text-center mb-7">
             <h2 className="mb-1.5 font-header text-4xl uppercase text-header-light-blue sm:text-5xl lg:text-6xl lg:whitespace-nowrap">

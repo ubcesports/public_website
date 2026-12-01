@@ -35,7 +35,7 @@ const FAQS = [
 
 const LoungeFAQ = () => {
   return (
-    <section id="faq" className="w-full scroll-mt-24 px-5 pt-10 pb-20">
+    <section id="faq" className="w-full px-5 pt-10 pb-20">
       <div className="mx-auto w-full max-w-4xl">
         <h2
           className="
