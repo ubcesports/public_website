@@ -1,0 +1,366 @@
+[
+  {
+    "name": "Derek Lin",
+    "role": "president",
+    "departments": ["President"],
+    "profile_image": "/images/profile_images/Derek Lin.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/derek.lin_2003"
+    }
+  },
+  {
+    "name": "Karan Maini",
+    "role": "president",
+    "departments": ["President"],
+    "profile_image": "/images/profile_images/Karan Maini.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/karanvintage"
+    }
+  },
+  {
+    "name": "Dominique Diaz",
+    "role": "vp",
+    "departments": ["CTM"],
+    "profile_image": "/images/profile_images/Dominique Diaz.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/_dominiquediaz"
+    }
+  },
+  {
+    "name": "Jeff Yu",
+    "role": "vp",
+    "departments": ["CTM", "Overwatch"],
+    "profile_image": "/images/profile_images/Jeff Yu.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/bzl10_"
+    }
+  },
+  {
+    "name": "Tina Sun",
+    "role": "vp",
+    "departments": ["External Relations", "Strategy"],
+    "profile_image": "/images/profile_images/Tina Sun.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/tinajysun"
+    }
+  },
+  {
+    "name": "Alejandro Garcia",
+    "role": "vp",
+    "departments": ["Finance"],
+    "profile_image": "/images/profile_images/Alejandro Garcia.jpg",
+    "socials": {}
+  },
+  {
+    "name": "Olivia Huang",
+    "role": "vp",
+    "departments": ["Finance"],
+    "profile_image": "/images/profile_images/Olivia Huang.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/olivia_h_9928"
+    }
+  },
+  {
+    "name": "Christine Choi",
+    "role": "vp",
+    "departments": ["Human Resources"],
+    "profile_image": "/images/profile_images/Christine Choi.jpg",
+    "socials": {}
+  },
+  {
+    "name": "Melanie Lee",
+    "role": "vp",
+    "departments": ["Human Resources"],
+    "profile_image": "/images/profile_images/Melanie Lee.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/mel_leelj"
+    }
+  },
+  {
+    "name": "Kate Samonkraisorakit",
+    "role": "vp",
+    "departments": ["Internal Relations"],
+    "profile_image": "/images/profile_images/Kate Samonkraisorakit.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/katesmkt"
+    }
+  },
+  {
+    "name": "Samson Ng",
+    "role": "vp",
+    "departments": ["Internal Relations"],
+    "profile_image": "/images/profile_images/Samson Ng.jpg",
+    "socials": {}
+  },
+  {
+    "name": "Jennifer Chen",
+    "role": "vp",
+    "departments": ["Marketing"],
+    "profile_image": "/images/profile_images/Jennifer Chen.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/jen_chenjy"
+    }
+  },
+  {
+    "name": "Brahm Wongwandanee",
+    "role": "vp",
+    "departments": ["Marketing", "Rhythm Games"],
+    "profile_image": "/images/profile_images/Brahm Wongwandanee.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/brahmnw"
+    }
+  },
+  {
+    "name": "Brian Shao",
+    "role": "vp",
+    "departments": ["Strategy", "Human Resources", "Software Development"],
+    "profile_image": "/images/profile_images/Brian Shao.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/brian.shao"
+    }
+  },
+  {
+    "name": "Gina Liu",
+    "role": "central_director",
+    "departments": ["Broadcast"],
+    "profile_image": "/images/profile_images/Gina Liu.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/l.tszyana"
+    }
+  },
+  {
+    "name": "Dawn Nguyen",
+    "role": "central_director",
+    "departments": ["Broadcast", "Human Resources"],
+    "profile_image": "/images/profile_images/Dawn Nguyen.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/_dishsoap"
+    }
+  },
+  {
+    "name": "Sudipto Islam",
+    "role": "central_director",
+    "departments": ["Software Development"],
+    "profile_image": "/images/profile_images/Sudipto Islam.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/mrmangoseed",
+      "youtube": "https://www.youtube.com/@MangoDev",
+      "linkedin": "https://www.linkedin.com/in/sudipto-islam/",
+      "github": "https://github.com/SudiMango"
+    }
+  },
+  {
+    "name": "Adolphe Bangayan",
+    "role": "game_director",
+    "departments": ["CS2"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Winnie Luk",
+    "role": "game_director",
+    "departments": ["CS2"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Jason Yang",
+    "role": "game_director",
+    "departments": ["Deadlock"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Thomas Chung",
+    "role": "game_director",
+    "departments": ["Deadlock", "Overwatch"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Gia Hao Lieu",
+    "role": "game_director",
+    "departments": ["FGC"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Jerry Hung",
+    "role": "game_director",
+    "departments": ["FGC"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Kai Lee",
+    "role": "game_director",
+    "departments": ["GeoGuessr", "Rocket League"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Adrian Zhou",
+    "role": "game_director",
+    "departments": ["League of Legends"],
+    "profile_image": "/images/profile_images/Adrian Zhou.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/adrian.zhou1"
+    }
+  },
+  {
+    "name": "Tim He",
+    "role": "game_director",
+    "departments": ["League of Legends"],
+    "profile_image": "/images/profile_images/Tim He.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/tim.he05"
+    }
+  },
+  {
+    "name": "AG Kusumanegara",
+    "role": "game_director",
+    "departments": ["Marvel Rivals"],
+    "profile_image": "/images/profile_images/AG Kusumanegara.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/ag.krisg"
+    }
+  },
+  {
+    "name": "Jenny Sun",
+    "role": "game_director",
+    "departments": ["Marvel Rivals", "CTM"],
+    "profile_image": "/images/profile_images/Jenny Sun.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/jennyuxi"
+    }
+  },
+  {
+    "name": "Ryan Yang",
+    "role": "game_director",
+    "departments": ["Overwatch"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Rodrigo Campos",
+    "role": "game_director",
+    "departments": ["R6"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Dylan Le",
+    "role": "game_director",
+    "departments": ["Rhythm Games"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Jacob del Callar",
+    "role": "game_director",
+    "departments": ["Rhythm Games"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Jai Khatri",
+    "role": "game_director",
+    "departments": ["Rocket League"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Ivan Zheng",
+    "role": "game_director",
+    "departments": ["Rocket League", "GeoGuessr"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Arran Sibbet",
+    "role": "game_director",
+    "departments": ["SSBM"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Aiden Chiu",
+    "role": "game_director",
+    "departments": ["SSBM", "League of Legends"],
+    "profile_image": "/images/profile_images/Aiden Chiu.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/aiden_chiu"
+    }
+  },
+  {
+    "name": "Jack Gessner",
+    "role": "game_director",
+    "departments": ["SSBU"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Ely Wong",
+    "role": "game_director",
+    "departments": ["Splatoon"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Ben Torry",
+    "role": "game_director",
+    "departments": ["Splatoon", "SSBU"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Lucas Zhang",
+    "role": "game_director",
+    "departments": ["Teamfight Tactics"],
+    "profile_image": "/images/profile_images/Lucas Zhang.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/lucaszhng"
+    }
+  },
+  {
+    "name": "Luke Clausi",
+    "role": "game_director",
+    "departments": ["Teamfight Tactics"],
+    "profile_image": "/images/profile_images/Luke Clausi.jpg",
+    "socials": {}
+  },
+  {
+    "name": "Brandan Bang",
+    "role": "game_director",
+    "departments": ["Tetris"],
+    "profile_image": "/images/profile_images/Brandan Bang.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/brandanbang"
+    }
+  },
+  {
+    "name": "Jeffrey Xue",
+    "role": "game_director",
+    "departments": ["Tetris"],
+    "profile_image": "/images/profile_images/Jeffrey Xue.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/hrungrung"
+    }
+  },
+  {
+    "name": "Elon Siddhartha Shaffer-Green",
+    "role": "game_director",
+    "departments": ["Valorant"],
+    "profile_image": null,
+    "socials": {}
+  },
+  {
+    "name": "Moses Song",
+    "role": "game_director",
+    "departments": ["Valorant"],
+    "profile_image": "/images/profile_images/Moses Song.jpg",
+    "socials": {
+      "instagram": "https://www.instagram.com/mosessongg"
+    }
+  }
+]
