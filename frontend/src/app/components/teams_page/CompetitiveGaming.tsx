@@ -1,9 +1,6 @@
 const CompetitiveGaming = () => {
   return (
-    <section
-      id="competitive-gaming"
-      className="w-full bg-bg-dark-blue px-5 py-12 sm:py-14"
-    >
+    <section id="competitive-gaming" className="w-full bg-bg-dark-blue px-5 py-12 sm:py-14">
       <div className="mx-auto w-full max-w-6xl">
         <h2 className="mb-2 font-header text-2xl uppercase text-header-light-blue sm:text-3xl lg:text-4xl">
           Competitive gaming with UBCEA

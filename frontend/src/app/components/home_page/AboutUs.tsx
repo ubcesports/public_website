@@ -5,7 +5,10 @@ import ScrollDownButton from "../ScrollDownButton";
 
 const AboutUs = () => {
   return (
-    <section id="about-us" className="relative min-h-[calc(100svh-var(--header-height))] w-full overflow-hidden">
+    <section
+      id="about-us"
+      className="relative min-h-[calc(100svh-var(--header-height))] w-full overflow-hidden"
+    >
       {/* Background image */}
       <Image
         src="/images/about_us.jpg"
