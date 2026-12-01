@@ -3,10 +3,7 @@ import ExecGroupSection from "../components/execs_page/ExecGroupSection";
 import ExecsHero from "../components/execs_page/ExecsHero";
 import OurTeamBanner from "../components/execs_page/OurTeamBanner";
 import WebsiteCredits from "../components/execs_page/WebsiteCredits";
-import {
-  EXEC_SECTIONS,
-  getExecProfiles,
-} from "../components/execs_page/execProfiles";
+import { EXEC_SECTIONS, getExecProfiles } from "../components/execs_page/execProfiles";
 
 export const metadata: Metadata = {
   title: "Executive Team",
