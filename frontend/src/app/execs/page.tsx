@@ -3,11 +3,7 @@ import ExecGroupSection from "../components/execs_page/ExecGroupSection";
 import ExecsHero from "../components/execs_page/ExecsHero";
 import OurTeamBanner from "../components/execs_page/OurTeamBanner";
 import WebsiteCredits from "../components/execs_page/WebsiteCredits";
-import {
-  EXEC_SECTIONS,
-  getExecProfiles,
-  type GroupedExecs,
-} from "../components/execs_page/execProfiles";
+import { EXEC_SECTIONS, getExecProfiles } from "../components/execs_page/execProfiles";
 
 export const metadata: Metadata = {
   title: "Executive Team",
@@ -15,15 +11,7 @@ export const metadata: Metadata = {
 };
 
 export default async function Execs() {
-  let groupedExecs: GroupedExecs = {};
-  let loadFailed = false;
-
-  try {
-    groupedExecs = await getExecProfiles();
-  } catch (error) {
-    console.error("Failed to load exec profiles", error);
-    loadFailed = true;
-  }
+  const groupedExecs = await getExecProfiles();
 
   const hasExecs = Object.values(groupedExecs).some((execs) => execs && execs.length > 0);
 
@@ -34,11 +22,9 @@ export default async function Execs() {
       <div className="w-full bg-bg-dark-blue">
         <OurTeamBanner />
 
-        {loadFailed || !hasExecs ? (
+        {!hasExecs ? (
           <p className="mx-auto max-w-2xl px-5 py-16 text-center font-sans text-lg text-white/80">
-            {loadFailed
-              ? "We couldn't load the executive team right now. Please check back soon."
-              : "Our executive team for this year will be announced soon."}
+            Our executive team for this year will be announced soon.
           </p>
         ) : (
           EXEC_SECTIONS.map(({ label, groups }) => (

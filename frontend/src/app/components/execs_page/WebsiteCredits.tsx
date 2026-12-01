@@ -1,7 +1,11 @@
 import SectionTitle from "./SectionTitle";
 
 const credits = [
-  { role: "Development", names: "Sudi, Ethan, Jon, Rudra" },
+  {
+    role: "Development",
+    names:
+      "Sudipto Islam, Brian Shao, Ethan Huynh-Younus, Jon Liu, Rudra Patel, Spencer Liu, Boris Zhang, Ruei Kuan Wei",
+  },
   { role: "UI Design", names: "Jennifer Chen, Brahm Wongwandanee" },
   { role: "Photography", names: "Tyler Nie" },
 ] as const;

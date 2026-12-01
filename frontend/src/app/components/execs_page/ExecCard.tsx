@@ -1,6 +1,7 @@
+import { UserRound } from "lucide-react";
 import type { IconType } from "react-icons";
 import { SiInstagram, SiTiktok, SiTwitch, SiX, SiYoutube } from "react-icons/si";
-import { FaLinkedin } from "react-icons/fa6";
+import { FaGithub, FaLinkedin } from "react-icons/fa6";
 import type { ExecProfile, ExecSocialPlatform } from "./execProfiles";
 
 const SOCIAL_ICONS: Record<ExecSocialPlatform, IconType> = {
@@ -10,6 +11,7 @@ const SOCIAL_ICONS: Record<ExecSocialPlatform, IconType> = {
   youtube: SiYoutube,
   tiktok: SiTiktok,
   linkedin: FaLinkedin,
+  github: FaGithub,
 };
 
 const SOCIAL_LABELS: Record<ExecSocialPlatform, string> = {
@@ -19,15 +21,8 @@ const SOCIAL_LABELS: Record<ExecSocialPlatform, string> = {
   youtube: "YouTube",
   tiktok: "TikTok",
   linkedin: "LinkedIn",
+  github: "GitHub",
 };
-
-const getInitials = (fullName: string) =>
-  fullName
-    .trim()
-    .split(/\s+/)
-    .slice(0, 2)
-    .map((part) => part[0]?.toUpperCase() ?? "")
-    .join("");
 
 type ExecCardProps = {
   exec: ExecProfile;
@@ -38,20 +33,15 @@ const ExecCard = ({ exec }: ExecCardProps) => {
     <div className="flex flex-col items-center text-center">
       <div className="relative size-28 shrink-0 overflow-hidden rounded-full sm:size-32">
         {exec.avatarUrl ? (
-          // Avatars can come from any host the backend stores them on, so we use a
-          // plain img instead of next/image to avoid pinning a fixed remotePatterns allowlist.
+          // Plain img instead of next/image since avatars may be external URLs.
           // eslint-disable-next-line @next/next/no-img-element
           <img src={exec.avatarUrl} alt="" className="size-full object-cover" />
         ) : (
           <div
             aria-hidden="true"
-            className="
-              flex size-full items-center justify-center
-              bg-linear-to-br from-space-teal to-space-purple
-              font-game text-3xl font-bold text-white sm:text-4xl
-            "
+            className="flex size-full items-center justify-center bg-space-purple/80 text-white/70"
           >
-            {getInitials(exec.fullName)}
+            <UserRound className="size-1/2" strokeWidth={1.5} />
           </div>
         )}
       </div>
