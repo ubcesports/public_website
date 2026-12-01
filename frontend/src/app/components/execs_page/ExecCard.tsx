@@ -28,6 +28,37 @@ type ExecCardProps = {
   exec: ExecProfile;
 };
 
+export const ExecSocials = ({ exec }: ExecCardProps) => {
+  if (exec.socials.length === 0) return null;
+
+  return (
+    <div className="mt-2 flex flex-wrap items-center justify-center gap-1.5">
+      {exec.socials.map((social) => {
+        const Icon = SOCIAL_ICONS[social.platform];
+        return (
+          <a
+            key={social.platform}
+            href={social.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${exec.fullName} on ${SOCIAL_LABELS[social.platform]}`}
+            className="
+              flex size-7 items-center justify-center rounded-full
+              bg-white/10 text-white
+              transition-[background-color,transform] duration-200 ease-out
+              hover:scale-110 hover:bg-accent-blue
+              focus-visible:scale-110 focus-visible:bg-accent-blue
+              focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-blue
+            "
+          >
+            <Icon aria-hidden="true" className="size-3.5" />
+          </a>
+        );
+      })}
+    </div>
+  );
+};
+
 const ExecCard = ({ exec }: ExecCardProps) => {
   return (
     <div className="flex flex-col items-center text-center">
@@ -51,32 +82,7 @@ const ExecCard = ({ exec }: ExecCardProps) => {
       </p>
       <p className="font-sans text-xs text-header-light-blue sm:text-sm">{exec.title}</p>
 
-      {exec.socials.length > 0 && (
-        <div className="mt-2 flex flex-wrap items-center justify-center gap-1.5">
-          {exec.socials.map((social) => {
-            const Icon = SOCIAL_ICONS[social.platform];
-            return (
-              <a
-                key={social.platform}
-                href={social.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`${exec.fullName} on ${SOCIAL_LABELS[social.platform]}`}
-                className="
-                  flex size-7 items-center justify-center rounded-full
-                  bg-white/10 text-white
-                  transition-[background-color,transform] duration-200 ease-out
-                  hover:scale-110 hover:bg-accent-blue
-                  focus-visible:scale-110 focus-visible:bg-accent-blue
-                  focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-blue
-                "
-              >
-                <Icon aria-hidden="true" className="size-3.5" />
-              </a>
-            );
-          })}
-        </div>
-      )}
+      <ExecSocials exec={exec} />
     </div>
   );
 };
