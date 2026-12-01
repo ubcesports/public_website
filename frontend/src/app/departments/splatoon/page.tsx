@@ -3,8 +3,7 @@ import Hero from "../../components/departments_page/generic/Hero";
 import About from "../../components/departments_page/generic/About";
 import Events from "../../components/departments_page/generic/Events";
 import Teams from "../../components/departments_page/generic/Teams";
-import Directors from "../../components/departments_page/generic/Directors";
-// import StickerStrip from '../../components/departments_page/generic/StickerStrip';
+import PhotoGallery from "../../components/departments_page/generic/PhotoGallery";
 import { gameData } from "../../../constants/gameData";
 
 const game = gameData.splatoon;
@@ -19,12 +18,16 @@ export default function GamePage() {
     <main className="w-full bg-bg-dark-blue text-white">
       <Hero title={game.name} imageSrc={game.heroImage} />
       <div className="w-full bg-linear-to-b from-bg-dark-blue from-15% to-bg-indigo">
-        <About imageSrc={game.aboutImage} description={game.aboutText} />
+        <About
+          imageSrc={game.aboutImage}
+          description={game.aboutText}
+          discordUrl={game.discordUrl}
+          websiteUrl={game.websiteUrl}
+        />
         <Events imageSrc={game.eventsImage} location={game.location} events={game.events} />
-        {/* Photo gallery: re-enable once we have photos. */}
-        {/* <StickerStrip images={game.stickerStripImages} /> */}
-        <Teams playerCardImage={game.playerCardImage} />
-        <Directors directors={game.directors} />
+        {game.photos && <PhotoGallery images={game.photos} />}
+        <Teams department="splatoon" />
+        {/* Directors opted out of being shown on this page. */}
       </div>
     </main>
   );
