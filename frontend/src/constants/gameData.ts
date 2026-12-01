@@ -20,7 +20,10 @@ export interface GamePageData {
   events: string[];
   directors: Director[];
   playerCardImage: string;
-  stickerStripImages: string[];
+  photos?: string[];
+  // Department Discord invite and own website, when they have them
+  discordUrl?: string;
+  websiteUrl?: string;
 }
 
 export const gameData: Record<string, GamePageData> = {
@@ -46,10 +49,14 @@ export const gameData: Record<string, GamePageData> = {
       { name: "Tim", role: "Director", image: "/department_pages/ubceaBANG.png" },
     ],
     playerCardImage: "/department_pages/ubceaBANG.png",
-    stickerStripImages: [
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
+    photos: [
+      "/department_pages/lol/photo-1.jpg",
+      "/department_pages/lol/photo-2.jpg",
+      "/department_pages/lol/photo-3.jpg",
+      "/department_pages/lol/photo-4.jpg",
+      "/department_pages/lol/photo-5.jpg",
+      "/department_pages/lol/photo-6.jpg",
+      "/department_pages/lol/photo-7.jpg",
     ],
   },
   cs2: {
@@ -69,11 +76,6 @@ export const gameData: Record<string, GamePageData> = {
     ],
     directors: [{ name: "Andy", role: "Director", image: "/department_pages/ubceaBANG.png" }],
     playerCardImage: "/department_pages/ubceaBANG.png",
-    stickerStripImages: [
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-    ],
   },
   fgc: {
     name: "Fighting Games",
@@ -94,11 +96,6 @@ export const gameData: Record<string, GamePageData> = {
       { name: "Jerry", role: "Director", image: "/department_pages/ubceaBANG.png" },
     ],
     playerCardImage: "/department_pages/ubceaBANG.png",
-    stickerStripImages: [
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-    ],
   },
   rivals: {
     name: "Marvel Rivals",
@@ -120,11 +117,8 @@ export const gameData: Record<string, GamePageData> = {
       { name: "AG", role: "Director", image: "/department_pages/ubceaBANG.png" },
     ],
     playerCardImage: "/department_pages/ubceaBANG.png",
-    stickerStripImages: [
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-    ],
+    discordUrl: "https://discord.gg/B78YErESe7",
+    photos: ["/department_pages/rivals/photo-1.jpg"],
   },
   r6: {
     name: "Rainbow Six Siege",
@@ -145,11 +139,7 @@ export const gameData: Record<string, GamePageData> = {
       { name: "Simon", role: "Director", image: "/department_pages/ubceaBANG.png" },
     ],
     playerCardImage: "/department_pages/ubceaBANG.png",
-    stickerStripImages: [
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-    ],
+    discordUrl: "https://discord.gg/uPvhqq7D3a",
   },
   rg: {
     name: "Rhythm Games",
@@ -171,11 +161,6 @@ export const gameData: Record<string, GamePageData> = {
       { name: "Jacob", role: "Director", image: "/department_pages/ubceaBANG.png" },
     ],
     playerCardImage: "/department_pages/ubceaBANG.png",
-    stickerStripImages: [
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-    ],
   },
   smashultimate: {
     name: "Smash Ultimate",
@@ -193,11 +178,6 @@ export const gameData: Record<string, GamePageData> = {
     ],
     directors: [{ name: "Jack", role: "Director", image: "/department_pages/ubceaBANG.png" }],
     playerCardImage: "/department_pages/ubceaBANG.png",
-    stickerStripImages: [
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-    ],
   },
   ssbm: {
     name: "Smash Melee",
@@ -217,11 +197,7 @@ export const gameData: Record<string, GamePageData> = {
       { name: "Arran", role: "Director", image: "/department_pages/ubceaBANG.png" },
     ],
     playerCardImage: "/department_pages/ubceaBANG.png",
-    stickerStripImages: [
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-    ],
+    photos: ["/department_pages/ssbm/photo-5.jpg", "/department_pages/ssbm/photo-6.jpg"],
   },
   splatoon: {
     name: "Splatoon",
@@ -238,11 +214,8 @@ export const gameData: Record<string, GamePageData> = {
       { name: "Ely", role: "Director", image: "/department_pages/ubceaBANG.png" },
     ],
     playerCardImage: "/department_pages/ubceaBANG.png",
-    stickerStripImages: [
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-    ],
+    discordUrl: "https://discord.gg/P9B6Xr3yxq",
+    photos: ["/department_pages/splatoon/photo-1.jpg"],
   },
   tft: {
     name: "Teamfight Tactics",
@@ -265,11 +238,7 @@ export const gameData: Record<string, GamePageData> = {
       { name: "Luke", role: "Director", image: "/department_pages/ubceaBANG.png" },
     ],
     playerCardImage: "/department_pages/ubceaBANG.png",
-    stickerStripImages: [
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-    ],
+    photos: ["/department_pages/tft/photo-1.jpg", "/department_pages/tft/photo-2.jpg"],
   },
   tetris: {
     name: "Tetris",
@@ -292,10 +261,11 @@ export const gameData: Record<string, GamePageData> = {
       { name: "Jeffrey X.", role: "Director", image: "/department_pages/ubceaBANG.png" },
     ],
     playerCardImage: "/department_pages/ubceaBANG.png",
-    stickerStripImages: [
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
+    photos: [
+      "/department_pages/tetris/photo-1.jpg",
+      "/department_pages/tetris/photo-2.jpg",
+      "/department_pages/tetris/photo-3.jpg",
+      "/department_pages/tetris/photo-4.jpg",
     ],
   },
   val: {
@@ -318,10 +288,10 @@ export const gameData: Record<string, GamePageData> = {
       { name: "Moses", role: "Director", image: "/department_pages/ubceaBANG.png" },
     ],
     playerCardImage: "/department_pages/ubceaBANG.png",
-    stickerStripImages: [
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
+    photos: [
+      "/department_pages/val/photo-1.jpg",
+      "/department_pages/val/photo-2.jpg",
+      "/department_pages/val/photo-3.jpg",
     ],
   },
   geoguessr: {
@@ -335,24 +305,42 @@ export const gameData: Record<string, GamePageData> = {
     events: ["Largest events coincide with in-person UBCEA events immediately following them"],
     directors: [{ name: "Kai L.", role: "Director", image: "/department_pages/ubceaBANG.png" }],
     playerCardImage: "/department_pages/ubceaBANG.png",
-    stickerStripImages: [
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
-      "/department_pages/ubceaBANG.png",
+  },
+  rl: {
+    name: "Rocket League",
+    description: "Meet the UBC Esports Rocket League community and teams.",
+    heroImage: "/departments/rl.jpg",
+    aboutImage: "/departments/rl.jpg",
+    eventsImage: "/departments/rl.jpg",
+    location: "Online - UBCRL Discord",
+    aboutText:
+      "The UBC Rocket League community, started in 2021 and run by around 5 executives. We field 2 competitive teams per semester.",
+    events: [
+      "Inhouses - biweekly Tuesdays at 6 PM in the UBCRL Discord (we alternate weeks with SFU RL)",
+      "Cascadia Cup - our flagship event, with competitive teams from post-secondary schools across North America",
+      "Crew Battles - around January, more inclusive for lower level players",
+    ],
+    directors: [],
+    playerCardImage: "/department_pages/ubceaBANG.png",
+    discordUrl: "https://discord.gg/daFX3cDWh2",
+    websiteUrl: "https://ubcrl.ca",
+  },
+  ow: {
+    name: "Overwatch",
+    description: "Meet the UBC Esports Overwatch community and teams.",
+    heroImage: "/departments/ow.webp",
+    aboutImage: "/departments/ow.webp",
+    eventsImage: "/departments/ow.webp",
+    location: "AMS Student Nest Room 2132",
+    aboutText:
+      "The UBC Esports Overwatch department hosts inhouses, tournaments and community events for Overwatch players of all skill levels, and supports UBC's competitive Overwatch teams.",
+    events: ["Inhouses on Wednesdays"],
+    directors: [],
+    playerCardImage: "/department_pages/ubceaBANG.png",
+    photos: [
+      "/department_pages/ow/photo-1.jpg",
+      "/department_pages/ow/photo-2.jpg",
+      "/department_pages/ow/photo-3.jpg",
     ],
   },
-  // Rocket league has their own website
-  //   rl: {
-  //     name: "Rocket League",
-  //     description: "Meet the UBC Esports Rocket League community and teams.",
-  //     heroImage: "/department_pages/rl_hero.jpg",
-  //     aboutImage: "/department_pages/rl_about.jpg",
-  //     eventsImage: "/department_pages/rl_events.jpg",
-  //     location: "AMS Student Nest Room 2132",
-  //     aboutText: "Rocket League community with ~5 executives. Started in 2021 with 2 competitive teams per semester.",
-  //     events: ["Weekly inhouses - Tuesdays 6 PM biweekly (alternating with SFU RL)", "Cascadia Cup (flagship event - competitive teams from post-secondary schools across NA)", "Crew Battles - January (more inclusive for lower level players)"],
-  //     directors: [{ name: "TBD", role: "Director", image: "/department_pages/ubceaBANG.png" }],
-  //     playerCardImage: "/department_pages/ubceaBANG.png",
-  //     stickerStripImages: ["/department_pages/ubceaBANG.png", "/department_pages/ubceaBANG.png", "/department_pages/ubceaBANG.png"],
-  //   },
 };

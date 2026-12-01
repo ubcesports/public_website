@@ -4,9 +4,11 @@ import GradientButton from "../../GradientButton";
 interface AboutProps {
   imageSrc: string;
   description: string;
+  discordUrl?: string;
+  websiteUrl?: string;
 }
 
-export default function About({ imageSrc, description }: AboutProps) {
+export default function About({ imageSrc, description, discordUrl, websiteUrl }: AboutProps) {
   return (
     <section
       id="about"
@@ -38,12 +40,16 @@ export default function About({ imageSrc, description }: AboutProps) {
           >
             UBCEA Discord
           </GradientButton>
-          <GradientButton
-            href="https://discord.gg/ubcesports"
-            textSize="text-[clamp(0.875rem,1.5vw,1.625rem)]"
-          >
-            Department Discord
-          </GradientButton>
+          {discordUrl && (
+            <GradientButton href={discordUrl} textSize="text-[clamp(0.875rem,1.5vw,1.625rem)]">
+              Department Discord
+            </GradientButton>
+          )}
+          {websiteUrl && (
+            <GradientButton href={websiteUrl} textSize="text-[clamp(0.875rem,1.5vw,1.625rem)]">
+              Department Website
+            </GradientButton>
+          )}
         </div>
       </div>
     </section>
