@@ -309,9 +309,9 @@ export const gameData: Record<string, GamePageData> = {
   rl: {
     name: "Rocket League",
     description: "Meet the UBC Esports Rocket League community and teams.",
-    heroImage: "/departments/rl.jpg",
-    aboutImage: "/departments/rl.jpg",
-    eventsImage: "/departments/rl.jpg",
+    heroImage: "/department_pages/rl_hero.jpg",
+    aboutImage: "/department_pages/rl_about.jpg",
+    eventsImage: "/department_pages/rl_events.jpg",
     location: "Online - UBCRL Discord",
     aboutText:
       "The UBC Rocket League community, started in 2021 and run by around 5 executives. We field 2 competitive teams per semester.",
@@ -328,9 +328,9 @@ export const gameData: Record<string, GamePageData> = {
   ow: {
     name: "Overwatch",
     description: "Meet the UBC Esports Overwatch community and teams.",
-    heroImage: "/departments/ow.webp",
-    aboutImage: "/departments/ow.webp",
-    eventsImage: "/departments/ow.webp",
+    heroImage: "/department_pages/ow_hero.jpg",
+    aboutImage: "/department_pages/ow_about.jpg",
+    eventsImage: "/department_pages/ow_events.jpg",
     location: "AMS Student Nest Room 2132",
     aboutText:
       "The UBC Esports Overwatch department hosts inhouses, tournaments and community events for Overwatch players of all skill levels, and supports UBC's competitive Overwatch teams.",
