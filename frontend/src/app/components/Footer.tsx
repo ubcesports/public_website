@@ -64,25 +64,25 @@ const navItems = [
 
 const Footer = () => {
   return (
-    <footer className="bg-bg-gray flex lg:flex-row flex-col items-center justify-center w-full lg:h-60 h-180 max-lg:p-5">
+    <footer className="bg-bg-gray flex lg:flex-row flex-col items-center justify-center w-full lg:h-60 max-lg:px-5 max-lg:py-10">
       {/* Logo */}
       <Image
         src="/logo/logo_variant_3.png"
         alt="UBCEA logo"
         width={2001}
         height={2001}
-        sizes="120px"
-        className="size-60"
+        sizes="240px"
+        className="lg:size-48 xl:size-60 size-60"
       />
 
       {/* Info section */}
-      <div className="flex flex-col lg:mr-30 max-lg:items-center max-lg:justify-center">
+      <div className="flex flex-col lg:mr-12 xl:mr-30 max-lg:items-center max-lg:justify-center">
         <h2
           className="
               mb-2
               bg-linear-to-r from-teal to-darker-light-blue
               bg-clip-text
-              font-header lg:text-4xl text-3xl uppercase
+              font-header xl:text-4xl text-3xl uppercase
               text-transparent text-center lg:text-left
             "
         >
@@ -96,7 +96,7 @@ const Footer = () => {
           communications@ubcesports.ca
         </Link>
 
-        <div className="flex items-center gap-5">
+        <div className="flex items-center gap-5 lg:gap-4 xl:gap-5 max-lg:flex-wrap max-lg:justify-center">
           {socialLinks.map(({ label, href, Icon }) => (
             <Link
               key={label}
@@ -133,6 +133,34 @@ const Footer = () => {
             </li>
           ))}
         </ul>
+      </div>
+
+      {/* Partner */}
+      <div className="flex flex-col items-center lg:ml-12 xl:ml-30 lg:mt-0 mt-10">
+        <h3 className="font-sans text-teal text-2xl font-bold">Our Partner</h3>
+
+        <Link
+          href="https://www.bc-computers.ca/"
+          aria-label="BC Computers"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="
+              rounded-lg
+              transition-transform duration-200 ease-out
+              hover:scale-105 focus-visible:scale-105
+              focus-visible:outline-2 focus-visible:outline-offset-4
+              focus-visible:outline-teal
+            "
+        >
+          <Image
+            src="/logo/bc_computers_logo_color.png"
+            alt="BC Computers logo"
+            width={5500}
+            height={5500}
+            sizes="(min-width: 1280px) 176px, 160px"
+            className="xl:size-44 lg:size-40 size-40"
+          />
+        </Link>
       </div>
     </footer>
   );
