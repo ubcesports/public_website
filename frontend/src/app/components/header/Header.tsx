@@ -38,7 +38,12 @@ export default function Header() {
   const isSolid = isMenuOpen || isScrolled;
 
   return (
-    <header className="fixed top-0 left-0 z-50 w-full">
+    <header
+      className="fixed top-0 left-0 z-50 w-full"
+      onClick={(e) => {
+        if ((e.target as HTMLElement).closest("a")) setIsMenuOpen(false);
+      }}
+    >
       {/* Fading gradient shown at the top of the page */}
       <div
         aria-hidden
