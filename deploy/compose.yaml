@@ -1,5 +1,17 @@
+# Every service opts in to the shared Grafana Alloy collector (ubcea-infrastructure),
+# which ships logs to Loki and container metrics to Prometheus.
+x-observability: &observability
+  labels:
+    com.ubcea.logs.enabled: "true"
+  logging:
+    driver: json-file
+    options:
+      max-size: "10m"
+      max-file: "5"
+
 services:
   website:
+    <<: *observability
     image: ${WEBSITE_IMAGE}
     restart: unless-stopped
     ports:
